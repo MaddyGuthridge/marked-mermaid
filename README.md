@@ -1,5 +1,14 @@
 # @MaddyGuthridge/marked-mermaid
 
+## 🚨 DEPRECATED 🚨
+
+***IMPORTANT:*** this librari is no-longer maintained. I am instead using
+[`marked-pele`](https://www.npmjs.com/package/marked-pele), which uses the
+[`pele`](https://pele.run/) library to offer superior performance and support
+for server-side rendering.
+
+## About
+
 A simple Marked extension to render mermaid diagrams.
 
 ```mermaid
